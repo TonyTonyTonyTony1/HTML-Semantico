@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Cousine:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "inter", sans-serif;
+    text-decoration: none;
+    
+}
+:root {
+    --bg-color: #1e1e1e;
+    --bg-text: #fff;
+}
+body {
+    background-color: var(--bg-color);
+    background-image: url(./img/img.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 30% 30%;
+
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 55px 196px;
+    align-items: center;
+    & .icons {
+        display: flex;
+        gap: 17px;
+        color: var(--bg-text);
+        
+    }
+    & nav {
+        display: flex;
+        gap: 30px;
+        & a {
+            color: var(--bg-text);
+        }
+
+    }
+
+}
